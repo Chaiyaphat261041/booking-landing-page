@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Serenity Resort | จองที่พักออนไลน์</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Prompt', sans-serif; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <nav class="bg-white/90 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-800">THE SERENITY</div>
+            <div class="hidden md:flex space-x-8 text-gray-600 font-medium">
+                <a href="#" class="hover:text-blue-600">หน้าแรก</a>
+                <a href="#rooms" class="hover:text-blue-600">ห้องพัก</a>
+                <a href="#booking" class="hover:text-blue-600">จองตอนนี้</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient h-[500px] flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">สัมผัสการพักผ่อนที่เหนือระดับ</h1>
+            <p class="text-lg md:text-xl font-light">เริ่มต้นค่ำคืนที่แสนพิเศษกับเราวันนี้</p>
+            <a href="#booking" class="mt-8 inline-block bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full transition-all transform hover:scale-105">จองที่พักเลย</a>
+        </div>
+    </header>
+
+    <section id="rooms" class="max-w-6xl mx-auto py-20 px-4">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">ห้องพักยอดนิยม</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=500&q=80" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Deluxe Ocean View</h3>
+                    <p class="text-gray-600 text-sm mb-4">สัมผัสวิวทะเลแบบ 180 องศา พร้อมสิ่งอำนวยความสะดวกครบครัน</p>
+                    <span class="text-blue-600 font-bold text-lg">฿2,500 / คืน</span>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=500&q=80" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Premier Garden Suite</h3>
+                    <p class="text-gray-600 text-sm mb-4">ห้องพักท่ามกลางสวนธรรมชาติที่เงียบสงบ เหมาะกับการพักผ่อน</p>
+                    <span class="text-blue-600 font-bold text-lg">฿1,800 / คืน</span>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=500&q=80" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Family Luxury Villa</h3>
+                    <p class="text-gray-600 text-sm mb-4">พื้นที่กว้างขวางสำหรับครอบครัว พร้อมสระว่ายน้ำส่วนตัว</p>
+                    <span class="text-blue-600 font-bold text-lg">฿5,500 / คืน</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="bg-slate-100 py-20 px-4">
+        <div class="max-w-xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-2xl">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">จองห้องพัก</h2>
+            <p class="text-center text-gray-500 mb-8">กรุณากรอกข้อมูลเพื่อเช็คห้องว่าง</p>
+            
+            <form id="bookingForm" class="space-y-5">
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700">ชื่อ-นามสกุล</label>
+                    <input type="text" id="name" placeholder="ภาษาไทยหรืออังกฤษ" required class="w-full p-3 border border-gray-200 rounded-lg mt-1 focus:ring-2 focus:ring-blue-500 outline-none transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700">วันที่เข้าพัก</label>
+                    <input type="date" id="date" required class="w-full p-3 border border-gray-200 rounded-lg mt-1 focus:ring-2 focus:ring-blue-500 outline-none transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700">เบอร์โทรศัพท์</label>
+                    <input type="tel" id="phone" placeholder="08x-xxx-xxxx" required class="w-full p-3 border border-gray-200 rounded-lg mt-1 focus:ring-2 focus:ring-blue-500 outline-none transition">
+                </div>
+                <button type="submit" id="submitBtn" class="w-full bg-blue-800 text-white font-bold py-4 rounded-lg hover:bg-blue-900 transition-all shadow-lg">
+                    ยืนยันการสำรองที่พัก
+                </button>
+            </form>
+            <p id="status" class="mt-6 text-center font-medium"></p>
+        </div>
+    </section>
+
+    <footer class="bg-white py-10 border-t border-gray-100 text-center">
+        <p class="text-gray-400 text-sm">© 2026 The Serenity Resort. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const scriptURL = 'YOUR_APPS_SCRIPT_URL_HERE'; 
+        const form = document.getElementById('bookingForm');
+        const status = document.getElementById('status');
+        const btn = document.getElementById('submitBtn');
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            btn.disabled = true;
+            btn.innerText = 'กำลังดำเนินการ...';
+            status.innerText = 'กำลังส่งข้อมูลการจองของคุณ...';
+
+            const data = {
+                name: document.getElementById('name').value,
+                date: document.getElementById('date').value,
+                phone: document.getElementById('phone').value
+            };
+
+            fetch(scriptURL, {
+                method: 'POST',
+                mode: 'no-cors',
+                cache: 'no-cache',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            })
+            .then(() => {
+                status.innerText = '✅ จองสำเร็จ! ข้อมูลถูกบันทึกลงระบบแล้ว';
+                status.className = 'mt-6 text-center font-medium text-green-600';
+                form.reset();
+                btn.disabled = false;
+                btn.innerText = 'ยืนยันการสำรองที่พัก';
+            })
+            .catch(error => {
+                status.innerText = '❌ เกิดข้อผิดพลาด กรุณาลองใหม่';
+                status.className = 'mt-6 text-center font-medium text-red-600';
+                btn.disabled = false;
+            });
+        });
+    </script>
+</body>
+</html>
